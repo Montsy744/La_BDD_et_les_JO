@@ -16,7 +16,28 @@ ORDER BY nb_participations DESC
 LIMIT 20;
 ```
 ### Résultat :
-GRAPHE 1
+| Athlète  | Nombre de participation |
+| :--------------- | -----:|
+| Ian Millar                                      |                10|
+| Hubert Raudaschl                                |                 9|
+| Afanasijs Kuzmins                               |                 9|
+| Durward Randolph Knowles                        |                 8|
+| Aleksandr Vladimirovich Popov                   |                 8|
+| Francisco Boza Dibos                            |                 8|
+| Raimondo D'Inzeo                                |                 8|
+| Nino Salukvadze (-Machavariani)                 |                 8|
+| Piero D'Inzeo                                   |                 8|
+| Lesley Allison Thompson-Willie                  |                 8|
+| Paul Bert Elvstrm                               |                 8|
+| Rajmond Debevec                                 |                 8|
+| Josefa Idem-Guerrini                            |                 8|
+| Joo Filipe Gaspar Rodrigues                     |                 7|
+| John Michael Plumb                              |                 7|
+| Andrew James Hoy                                |                 7|
+| Jeannie Longo-Ciprelli                          |                 7|
+| Jess ngel Garca Bragado                         |                 7|
+| Jozeph Johannes Gerhardus Marinus "Jos" Lansink |                 7|
+| Hiroshi Suzuki                                  |                 7|
 
 ## Commentaire :
 Cette requête nous permet d'avoir un tableau qui regroupe les 20 athlètes qui ont le plus de participations aux jeux Olympiques.
@@ -42,10 +63,90 @@ GROUP BY n.region
 ORDER BY nb_sportifs DESC;
 ```
 ### Résultat :
-GRAPHE 2
+ |        pays          | moyenne_age | nb_sportifs | age_min | age_max |
+| :--------------- | -----:| -----:| -----:| -----:|
+| USA                    |       25.82 |         204 |      16 |      44|
+| Canada                 |       25.48 |         191 |      16 |      49|
+| Italy                  |       26.73 |         179 |      15 |      46|
+| Russia                 |       25.78 |         174 |      16 |      39|
+| Germany                |       27.38 |         155 |      16 |      39|
+| Switzerland            |       26.48 |         125 |      16 |      42|
+| Japan                  |       26.52 |         110 |      17 |      41|
+| Sweden                 |       26.79 |         106 |      16 |      39|
+| Finland                |       26.61 |          90 |      16 |      39|
+| Czech Republic         |       26.28 |          83 |      18 |      41|
+| France                 |       26.28 |          82 |      17 |      38|
+| China                  |       23.52 |          74 |      14 |      32|
+| Austria                |       27.70 |          73 |      18 |      38|
+| Norway                 |       28.19 |          67 |      17 |      43|
+| Slovakia               |       25.52 |          58 |      16 |      38|
+| Latvia                 |       26.38 |          57 |      18 |      39|
+| Kazakhstan             |       25.04 |          55 |      16 |      37|
+| Ukraine                |       25.61 |          52 |      17 |      36|
+| Poland                 |       25.22 |          45 |      18 |      35|
+| Australia              |       25.71 |          40 |      18 |      35|
+| South Korea            |       21.56 |          40 |      15 |      32|
+| UK                     |       26.85 |          39 |      20 |      40|
+| Slovenia               |       25.07 |          36 |      19 |      35|
+| Netherlands            |       25.87 |          33 |      19 |      37|
+| Belarus                |       27.14 |          28 |      18 |      39|
+| Estonia                |       25.63 |          26 |      16 |      35|
+| Romania                |       24.57 |          25 |      18 |      33|
+| Croatia                |       22.76 |          23 |      18 |      44|
+| Bulgaria               |       26.18 |          21 |      16 |      32|
+| Hungary                |       24.59 |          19 |      16 |      34|
+| Spain                  |       24.50 |          16 |      16 |      36|
+| New Zealand            |       29.33 |          15 |      16 |      50|
+| Argentina              |       23.76 |           9 |      20 |      44|
+| Brazil                 |       27.42 |           9 |      22 |      38|
+| Chile                  |       23.27 |           9 |      15 |      29|
+| Lithuania              |       22.71 |           7 |      20 |      35|
+| Moldova                |       27.00 |           6 |      16 |      33|
+| Turkey                 |       20.94 |           6 |      18 |      23|
+| North Korea            |       20.86 |           6 |      16 |      27|
+| Serbia                 |       27.00 |           6 |      16 |      38|
+| Bosnia and Herzegovina |       21.11 |           6 |      19 |      26|
+| Iceland                |       23.75 |           5 |      20 |      26|
+| Liechtenstein          |       26.92 |           5 |      16 |      34|
+| Israel                 |       25.83 |           5 |      18 |      31|
+| Armenia                |       21.67 |           5 |      18 |      29|
+| Greece                 |       26.50 |           5 |      15 |      31|
+| Belgium                |       28.75 |           4 |      23 |      38|
+| Denmark                |       28.75 |           4 |      19 |      42|
+| India                  |       25.20 |           4 |      24 |      29|
+| Ireland                |       25.80 |           4 |      20 |      38|
+| Monaco                 |       22.40 |           4 |      17 |      32|
+| Uzbekistan             |       22.75 |           4 |      20 |      25|
+| Andorra                |       24.80 |           3 |      21 |      27|
+| Macedonia              |       19.60 |           3 |      17 |      24|
+| Georgia                |       19.00 |           3 |      16 |      26|
+| South Africa           |       27.78 |           3 |      25 |      30|
+| Lebanon                |       25.14 |           3 |      21 |      41|
+| Mongolia               |       21.00 |           2 |      20 |      22|
+| Iran                   |       35.00 |           2 |      33 |      39|
+| Azerbaijan             |       27.50 |           2 |      25 |      30|
+| Algeria                |       24.33 |           2 |      20 |      33|
+| Cyprus                 |       28.00 |           1 |      28 |      28|
+| Costa Rica             |       49.00 |           1 |      49 |      49|
+| Bermuda                |       31.00 |           1 |      31 |      31|
+| Taiwan                 |       20.00 |           1 |      20 |      20|
+| Tajikistan             |       28.00 |           1 |      28 |      28|
+| Thailand               |       47.00 |           1 |      47 |      47|
+| Albania                |       19.00 |           1 |      19 |      19|
+| Venezuela              |       52.00 |           1 |      52 |      52|
+| Nepal                  |       36.00 |           1 |      36 |      36|
+| Madagascar             |       19.00 |           1 |      19 |      19|
+| Luxembourg             |       17.00 |           1 |      17 |      17|
+| Portugal               |       32.00 |           1 |      32 |      32|
+| Kyrgyzstan             |       26.00 |           1 |      26 |      26|
+| San Marino             |       18.00 |           1 |      18 |      18|
+| Senegal                |       24.00 |           1 |      24 |      24|
+| Kenya                  |       34.00 |           1 |      34 |      34|
+| Ethiopia               |       31.00 |           1 |      31 |      31|
+
 
 ### Commentaire :
-Cette requête nous permet d'avoir la totalité des pays qui ont participés aux Jeux Olympiques de 2006. On retoruve les données des 78 pays, tel que la moyenne d'âge, le nombre de sportif, l'âge minimum et l'âge maximum.
+Cette requête nous permet d'avoir la totalité des pays qui ont participés aux Jeux Olympiques de 2006. On retoruve les données des 78 pays, tel que la moyenne d'âge, le nombre de sportif, l'âge minimum et l'âge maximum. Ces données nous permet de voir que l'âge des les athlètes est la plupart du temps entre 20 et 30, on peut aussi voir qu'il y a des athlètes relativement jeune et très peu âgés.
 
 ## b. Âge moyen des médaillés vs participants
 
@@ -68,10 +169,13 @@ AND p.medal IS NOT NULL AND p.medal <> 'NA'
 AND p.age IS NOT NULL;
 ```
 ### Résultat :
-Graphe 3
+|  categorie   | age_moyen |
+| :--------------- | -----:|
+| Médaillés    |     26.06|
+| Participants |     25.97|
 
 ### Commentaire :
-Cette fois, la requête nous donne la moyenne d'âge des médaillés et des participants.
+Cette fois, la requête nous donne la moyenne d'âge des médaillés et des participants. Comme dit précédement, ici encore la moyenne d'âge est envrion de 25.
 
 ## c. Poids moyen des médaillés et participants (H/F)
 
@@ -101,10 +205,15 @@ AND p.medal IS NOT NULL AND p.medal <> 'NA'
 GROUP BY a.sex;
 ```
 ### Résultat :
-Graphe 4
+|sex |  categorie   | poids_moyen |
+| :--------------- | -----:|-----:|
+| F   | Participants |       62.08|
+| M   | Médaillés    |       82.32|
+| F   | Médaillés    |       64.37|
+| M   | Participants |       78.95|
 
 ### Commentaire :
-Grâce à cette requête nous avons des données sur la moyenne des hommes/femmes médaillés ou pas.
+Grâce à cette requête nous avons des données sur la moyenne des hommes/femmes médaillés ou pas. On voit très bien que les hommes sont plus lourd que les femmes à cause de leur constitution.
 
 #  - La place des femmes dans les JO
 
@@ -123,10 +232,26 @@ ORDER BY nb_medailes DESC
 LIMIT 15;
 ```
 ### Résultat :
-Graphe 5
+|   region    | nb_medailes |
+| :--------------- | -----:|
+| USA         |        2181|
+| Russia      |        1427|
+| Germany     |        1268|
+| Australia   |         889|
+| China       |         867|
+| Canada      |         742|
+| Italy       |         602|
+| France      |         582|
+| UK          |         564|
+| Netherlands |         519|
+| South Korea |         491|
+| Japan       |         481|
+| Norway      |         387|
+| Spain       |         386|
+| Sweden      |         364|
 
 ### Commentaire :
-Cete requête nous donne la liste des 15 pays qui ont gagnés le plus de médailles sur la periode 1993 et 2016.
+Cete requête nous donne la liste des 15 pays qui ont gagnés le plus de médailles sur la periode 1993 et 2016. On voit un très grand écart entre le premeiur et le 15, plus de 1800 médailles d'écart, et même entre le 1er et le 2ème il y a plus de 700 médailles d'écart ce qui nous montre très clairement la puissance des USA.
 
 ## b. Choisir 5 pays parmi ces 15 et, pour chacun d’eux, représenter l’évolution :
 
