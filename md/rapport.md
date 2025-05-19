@@ -16,28 +16,7 @@ ORDER BY nb_participations DESC
 LIMIT 20;
 ```
 ### Résultat :
-| Athlète  | Nombre de participation |
-| :--------------- | -----:|
-| Ian Millar                                      |                10|
-| Hubert Raudaschl                                |                 9|
-| Afanasijs Kuzmins                               |                 9|
-| Durward Randolph Knowles                        |                 8|
-| Aleksandr Vladimirovich Popov                   |                 8|
-| Francisco Boza Dibos                            |                 8|
-| Raimondo D'Inzeo                                |                 8|
-| Nino Salukvadze (-Machavariani)                 |                 8|
-| Piero D'Inzeo                                   |                 8|
-| Lesley Allison Thompson-Willie                  |                 8|
-| Paul Bert Elvstrm                               |                 8|
-| Rajmond Debevec                                 |                 8|
-| Josefa Idem-Guerrini                            |                 8|
-| Joo Filipe Gaspar Rodrigues                     |                 7|
-| John Michael Plumb                              |                 7|
-| Andrew James Hoy                                |                 7|
-| Jeannie Longo-Ciprelli                          |                 7|
-| Jess ngel Garca Bragado                         |                 7|
-| Jozeph Johannes Gerhardus Marinus "Jos" Lansink |                 7|
-| Hiroshi Suzuki                                  |                 7|
+![](./image/graphe1.png)
 
 ## Commentaire :
 Cette requête nous permet d'avoir un tableau qui regroupe les 20 athlètes qui ont le plus de participations aux jeux Olympiques.
@@ -231,24 +210,8 @@ GROUP BY n.region
 ORDER BY nb_medailes DESC
 LIMIT 15;
 ```
-### Résultat :
-|   region    | nb_medailes |
-| :--------------- | -----:|
-| USA         |        2181|
-| Russia      |        1427|
-| Germany     |        1268|
-| Australia   |         889|
-| China       |         867|
-| Canada      |         742|
-| Italy       |         602|
-| France      |         582|
-| UK          |         564|
-| Netherlands |         519|
-| South Korea |         491|
-| Japan       |         481|
-| Norway      |         387|
-| Spain       |         386|
-| Sweden      |         364|
+
+![](./image/disque.png)
 
 ### Commentaire :
 Cete requête nous donne la liste des 15 pays qui ont gagnés le plus de médailles sur la periode 1993 et 2016. On voit un très grand écart entre le premeiur et le 15, plus de 1800 médailles d'écart, et même entre le 1er et le 2ème il y a plus de 700 médailles d'écart ce qui nous montre très clairement la puissance des USA.
@@ -268,8 +231,9 @@ AND n.region IN ('USA', 'China', 'Germany', 'Russia', 'France')
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 1
+
+
+![](./image/courbe1.png)
 
 #### Commentaire :
 Nous pouvons ainsi voir grâce au résultat de la requête et les courbes les variations du nombre de participation, cela s'applique aux questions d'après mais les hauts et les bas représentent les JO d'hiver et d'été, il y a beaucoup moins de participant en hiver qu'en été.
@@ -287,8 +251,8 @@ AND n.region IN ('USA', 'China', 'Germany', 'Russia', 'France')
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 2
+
+![](./image/courbe2.png)
 
 #### Commentaire :
 Ici on des résultats très similaires au tableau précédent, ce qui semble assez logique, plus on a de participant plus on a des chances de décrocher la victoire pour le pays.
@@ -311,8 +275,8 @@ AND g.year BETWEEN 1992 AND 2016
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 3
+
+![](./image/courbe3.png)
 
 #### Commentaire :
 Les 5 courbes tirés du tableau nus permet de dire que le nombre de femme aux JO augmente de plus en plus au fil du temps.
@@ -334,8 +298,8 @@ AND g.year BETWEEN 1992 AND 2016
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 4
+
+![](./image/courbe4.png)
 
 #### Commentaire :
 Cette fois c'est pas les USA qui domine les autres, c'est la Chine qui a le plus de femme qui participent aux JO. Ce qui est assez interessant, seulement la Chine a plus de femme que d'homme, contrairement aux autres pays. On note tout de ême que les courbes sont croissantes.
@@ -362,8 +326,8 @@ AND g.year BETWEEN 1992 AND 2016
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 5
+
+![](./image/courbe5.png)
 
 #### Commentaire :
 On ne reconnait pas de forme dans les courbes, chaque femme de chaque pays semble avoir les mêmes chances de décrocher une médailles pour son pays. On ne retrouve pas de pays dominant.
@@ -390,8 +354,8 @@ WHERE n.region IN ('USA', 'China', 'Germany', 'Russia', 'France')
 GROUP BY n.region, g.year
 ORDER BY n.region, g.year;
 ```
-#### Résultat :
-Courbe 6
+
+![](./image/courbe6.png)
 
 #### Commentaire :
 Encore une fois on voit bien que la proportion de femme parmis les médaillées est le plus élevé en Chine, les uatres pays sont plus loin derière même si on voit que les courbes sont croissantes.
